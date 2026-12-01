@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "USD_SEK",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_USDSEK_USDSEK_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_USDSEK_USDSEK_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 1003,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 10.2985,
+    "high": 10.2985,
+    "low": 10.29558,
+    "close": 10.29684,
+    "volume": 85
+  },
+  "last_candle": {
+    "time": 1796143320,
+    "Time": "2026-12-01T16:42:00.000000000Z",
+    "open": 10.30866,
+    "high": 10.3088,
+    "low": 10.30694,
+    "close": 10.30828,
+    "volume": 148
+  },
+  "csv_file": "OANDA_USDSEK_USDSEK_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 1003,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 10.2985,
+    "high": 10.2985,
+    "low": 10.29558,
+    "close": 10.29684,
+    "volume": 85
+  },
+  "csv_last_candle": {
+    "time": 1796143320,
+    "Time": "2026-12-01T16:42:00.000000000Z",
+    "open": 10.30866,
+    "high": 10.3088,
+    "low": 10.30694,
+    "close": 10.30828,
+    "volume": 148
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:43:12.000000000Z",
+  "generated_at": "2026-12-01T16:43:12.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:43:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
